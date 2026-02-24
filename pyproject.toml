@@ -1,0 +1,8 @@
+[project]
+name = "ai-agent-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+Graph(nodes={'__start__': Node(id='__start__', name='__start__', data=RunnableCallable(tags=None, recurse=True, explode_args=False, func_accepts={}), metadata=None), 'llm_Call': Node(id='llm_Call', name='llm_Call', data=llm_Call(tags=None, recurse=True, explode_args=False, func_accepts={}), metadata=None), 'token_count': Node(id='token_count', name='token_count', data=token_count(tags=None, recurse=True, explode_args=False, func_accepts={}), metadata=None), '__end__': Node(id='__end__', name='__end__', data=None, metadata=None)}, edges=[Edge(source='__start__', target='llm_Call', data=None, conditional=False), Edge(source='llm_Call', target='token_count', data=None, conditional=False), Edge(source='token_count', target='__end__', data=None, conditional=False)])
